@@ -1,0 +1,6 @@
+*/Logs 
+/.vscode 
+/venv 
+*.log 
+/.idea
+/__pycache__
